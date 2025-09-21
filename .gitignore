@@ -1,0 +1,25 @@
+# Gradle
+.gradle
+/build/
+/out/
+gradle-app.setting
+.gradletasknamecache
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Eclipse / IDE
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Docker
+# No ignorar Dockerfile
+
+# Código fuente
+# No ignorar src/
